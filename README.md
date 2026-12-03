@@ -36,8 +36,8 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas**, combinando experiê
 ### 📊 Estatísticas
 
 <div align="center">
-  <img height="160em" src="https://github-readme-stats-fast.vercel.app/api?username=Pedro-Pizzi&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do Pedro" />
-  <img height="160em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Pedro-Pizzi&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
+  <img height="160em" src="./assets/profile-contributions.svg" alt="Estatísticas do Pedro" />
+  <img height="160em" src="./assets/profile-languages.svg" alt="Linguagens mais usadas" />
 </div>
 
 ---
