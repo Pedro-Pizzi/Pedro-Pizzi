@@ -1,53 +1,32 @@
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=8A2BE2&center=true&vCenter=true&width=500&lines=Ol%C3%A1%2C+eu+sou+o+Pedro+Pizzi+👋;Estudante+de+Sistemas;Focado+em+.NET+e+Seguran%C3%A7a;Construindo+solu%C3%A7%C3%B5es+reais" alt="Typing SVG" />
-  </a>
-</div>
+# Pedro Pizzi
 
----
+**Desenvolvimento de software · .NET e C# · Segurança da informação**
 
-### 👨‍💻 Sobre mim
+Minha experiência em operações de e-commerce me ensinou a olhar primeiro para o problema: o que dá trabalho hoje e o que um sistema pode simplificar? Levo essa pergunta aos meus projetos de Análise e Desenvolvimento de Sistemas.
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas**, combinando experiência prévia em operações de e-commerce com o desenvolvimento de software. Meu objetivo é criar sistemas eficientes e seguros, unindo lógica de negócios e tecnologia.
+Meu foco de estudo é **.NET, C# e Blazor**, com interesse em segurança da informação. Também desenvolvo projetos web com React e APIs com Python.
 
-- 🔭 Atualmente desenvolvendo o *Guia Digital para Inclusão de Empresas e Artesãos do Bordado*.
-- 💻 Focado no ecossistema **.NET (C#, Blazor)**.
-- 🔒 Aprofundando estudos em **Segurança da Informação e Pentest**.
-- 📫 Contato: [pedropizzi35@gmail.com](mailto:pedropizzi35@gmail.com)
+## Projetos em destaque
 
----
+### [Ibitinga Ponto a Ponto](https://github.com/Pedro-Pizzi/ibitinga-ponto-a-ponto)
 
-### 🛠️ Tecnologias e Ferramentas
+Vitrine digital de empresas, artesãos e eventos do bordado em Ibitinga (SP). É um projeto de extensão voltado à inclusão digital, com navegação pensada para celular e teclado.
 
-<div align="left">
-  <img src="https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white" alt=".NET" />
-  <img src="https://img.shields.io/badge/Blazor-5C2D91?style=for-the-badge&logo=blazor&logoColor=white" alt="Blazor" />
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
-  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</div>
+**Tecnologias:** React, Vite e Tailwind CSS.
 
----
+### [SGHSS](https://github.com/Pedro-Pizzi/sghss)
 
-### 📊 Estatísticas
+API acadêmica para uma instituição de saúde fictícia, com fluxos de cadastro, consultas e gestão de leitos. O projeto explora autenticação e proteção de dados no back-end.
 
-<div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=pedro-pizzi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&v=1" alt="Estatísticas do Pedro" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedro-pizzi&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&v=1" alt="Linguagens mais usadas" />
-</div>
+**Tecnologias:** Python, Django REST Framework e PostgreSQL.
 
----
+## Tecnologias
 
-### 🐍 Contribuições
+- **Foco de estudo:** C#, .NET e Blazor
+- **Front-end:** JavaScript, React, HTML e CSS
+- **Back-end e dados:** Python, Django REST Framework e PostgreSQL
+- **Versionamento:** Git e GitHub
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pedro-Pizzi/Pedro-Pizzi/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pedro-Pizzi/Pedro-Pizzi/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Pedro-Pizzi/Pedro-Pizzi/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
+## Contato
+
+[E-mail](mailto:pedropizzi35@gmail.com) · [Repositórios públicos](https://github.com/Pedro-Pizzi?tab=repositories)
